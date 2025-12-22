@@ -1,0 +1,339 @@
+.app-shell {
+  min-height: 100vh;
+  background: radial-gradient(circle at 10% 20%, rgba(67, 255, 210, 0.08), transparent 28%),
+    radial-gradient(circle at 80% 0%, rgba(255, 182, 99, 0.08), transparent 22%),
+    linear-gradient(120deg, #040915, #0a1627 50%, #050b16);
+  color: #e7edf5;
+  padding: 1.5rem;
+}
+
+.vault-wrapper {
+  max-width: 1200px;
+  margin: 0 auto 3rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.banner {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+  background: linear-gradient(135deg, rgba(15, 118, 110, 0.2), rgba(8, 47, 73, 0.5));
+  border: 1px solid rgba(125, 226, 209, 0.2);
+  border-radius: 18px;
+  padding: 1.5rem;
+  box-shadow: 0 16px 60px rgba(0, 0, 0, 0.35);
+}
+
+.banner h2 {
+  margin: 0.25rem 0;
+  font-size: 1.6rem;
+}
+
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #7de2d1;
+  font-size: 0.75rem;
+  margin: 0;
+}
+
+.muted {
+  color: #9cb2c7;
+  margin: 0.25rem 0;
+}
+
+.muted.small {
+  font-size: 0.85rem;
+}
+
+.banner-chip {
+  padding: 0.75rem 1rem;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 14px;
+  min-width: 220px;
+}
+
+.chip-label {
+  display: block;
+  font-size: 0.8rem;
+  color: #9cb2c7;
+}
+
+.chip-value {
+  display: block;
+  font-family: 'Space Grotesk', monospace;
+  word-break: break-all;
+  margin-top: 0.35rem;
+}
+
+.panel-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 1rem;
+}
+
+.panel-card {
+  background: rgba(10, 22, 39, 0.8);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  border-radius: 18px;
+  padding: 1.25rem;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+}
+
+.panel-card.highlight {
+  border-color: rgba(125, 226, 209, 0.3);
+}
+
+.panel-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.panel-kicker {
+  color: #f4a261;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: 0.8rem;
+  margin: 0;
+}
+
+.panel-title {
+  margin: 0.1rem 0;
+  font-size: 1.3rem;
+}
+
+.badge {
+  padding: 0.35rem 0.75rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #e7edf5;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  font-size: 0.9rem;
+}
+
+.ghost-button,
+.accent-button,
+.outline-button {
+  border: none;
+  border-radius: 12px;
+  padding: 0.75rem 1rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.12s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.ghost-button {
+  background: rgba(255, 255, 255, 0.06);
+  color: #e7edf5;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.accent-button {
+  background: linear-gradient(135deg, #7de2d1, #3fb8ac);
+  color: #041019;
+  box-shadow: 0 12px 30px rgba(125, 226, 209, 0.35);
+}
+
+.outline-button {
+  background: rgba(255, 255, 255, 0.04);
+  color: #f7b267;
+  border: 1px solid rgba(247, 178, 103, 0.4);
+}
+
+.ghost-button:hover,
+.accent-button:hover,
+.outline-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.25);
+}
+
+.vault-key {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+  padding: 0.9rem;
+  border-radius: 14px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px dashed rgba(255, 255, 255, 0.08);
+  margin-bottom: 1rem;
+}
+
+.value-mono {
+  font-family: 'Space Grotesk', monospace;
+  word-break: break-all;
+  margin: 0.35rem 0 0;
+  color: #e7edf5;
+}
+
+.value-mono.small {
+  font-size: 0.82rem;
+}
+
+.value-large {
+  font-size: 1.6rem;
+  margin: 0.2rem 0;
+}
+
+.form-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  color: #e7edf5;
+  font-weight: 600;
+}
+
+.text-input {
+  padding: 0.8rem 0.9rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.04);
+  color: #e7edf5;
+  font-size: 1rem;
+}
+
+.text-input:focus {
+  outline: 2px solid rgba(125, 226, 209, 0.4);
+}
+
+.database-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.database-item {
+  text-align: left;
+  width: 100%;
+  border-radius: 12px;
+  padding: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.03);
+  cursor: pointer;
+  color: #e7edf5;
+  transition: border-color 0.2s ease, transform 0.12s ease;
+}
+
+.database-item:hover {
+  border-color: rgba(125, 226, 209, 0.5);
+  transform: translateY(-1px);
+}
+
+.database-item.active {
+  border-color: rgba(125, 226, 209, 0.8);
+  background: rgba(125, 226, 209, 0.08);
+}
+
+.database-name {
+  font-weight: 700;
+}
+
+.database-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  color: #9cb2c7;
+  font-size: 0.9rem;
+}
+
+.database-actions {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.detail-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 0.75rem;
+}
+
+.action-row {
+  display: flex;
+  align-items: flex-end;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.decrypted-box {
+  padding: 0.8rem;
+  border-radius: 12px;
+  border: 1px solid rgba(125, 226, 209, 0.4);
+  background: rgba(125, 226, 209, 0.08);
+}
+
+.pill {
+  display: inline-block;
+  padding: 0.35rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.pill.success {
+  background: rgba(125, 226, 209, 0.2);
+  color: #7de2d1;
+  border-color: rgba(125, 226, 209, 0.5);
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.75rem;
+}
+
+.value-card {
+  padding: 0.8rem;
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.status-note {
+  padding: 0.85rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  background: rgba(255, 255, 255, 0.03);
+  font-weight: 600;
+}
+
+.warning-box {
+  padding: 0.8rem 1rem;
+  border-radius: 12px;
+  border: 1px solid rgba(247, 178, 103, 0.4);
+  background: rgba(247, 178, 103, 0.12);
+}
+
+.banner .muted {
+  max-width: 760px;
+}
+
+@media (max-width: 768px) {
+  .app-shell {
+    padding: 1rem;
+  }
+
+  .panel-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .banner {
+    flex-direction: column;
+  }
+}
